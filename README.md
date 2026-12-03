@@ -2,6 +2,10 @@
 
 Integrantes: Cristian Hernández, Diego Soto
 
+
+##LINK VIDEO YOUTUBE
+https://youtu.be/cvyRym2WBn8
+
 ## Compilación
 
 ```
